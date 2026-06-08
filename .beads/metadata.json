@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "awsomecli",
+  "project_id": "768374c7-64f9-48bb-9eb3-9435c768fa54"
+}
