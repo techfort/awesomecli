@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "awsomecli"
+version = "0.1.0"
+description = "A snazzy, stateful AWS CLI"
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.34",
+    "typer>=0.12",
+    "rich>=13",
+    "questionary>=2",
+    "prompt_toolkit>=3.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8",
+    "moto[ecs,s3,sqs,lambda,logs]>=5",
+    "pytest-mock>=3",
+]
+
+[project.scripts]
+awsomecli = "awsomecli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["awsomecli"]
